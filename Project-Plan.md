@@ -11,7 +11,7 @@
   - Adapting the network module to our service - Meric
 
 - 17-18 January:
-  - Error Handling - Meric, Kayacan
+  - Generating a package for each device, final testing with a large number of players and error handling - Meric, Kayacan
 
 - 19 January: 
   - Preparation of demo video and submission - Meric, Kayacan
