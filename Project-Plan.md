@@ -1,5 +1,5 @@
 - 5-9 January: 
-* * Implementation of the basic pong functionality - Meric
+- * Implementation of the basic pong functionality - Meric
 - - Implementation of the player controller - Kayacan
 
 - 9-13 January:
